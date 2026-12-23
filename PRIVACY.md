@@ -1,48 +1,44 @@
 # Privacy Policy — Sibkai Map Pro
 
+> **Official Privacy Policy (English / Deutsch / Русский):** **[https://ancora-apps-legal.netlify.app/](https://ancora-apps-legal.netlify.app/)**
+
 > **Language:** [English](#english) · [Deutsch](#deutsch) · [Русский](#русский)
 
 ---
 
 ## English
 
-**Sibkai Map Pro** is built with a **local-first, privacy-first** architecture.
+This is a short summary. For the full, authoritative Privacy Policy (GDPR / DSGVO), please read **[https://ancora-apps-legal.netlify.app/](https://ancora-apps-legal.netlify.app/)**.
 
-- **No personal data collection:** Sibkai Apps does not collect, store, sell, or share any personal data, usage analytics, or crash telemetry.
-- **No accounts or ads:** The application works without registration, subscriptions, or advertising networks.
-- **Local map files:** All KML and GeoJSON files you open, draw, edit, or export are processed strictly locally on your Windows device and are never uploaded to Sibkai Apps servers.
-- **Location (GPS):** Your location is requested only when you actively use the *"Where am I?"* feature. Coordinates remain strictly on your device.
-- **Third-party map services:**
-  - Displaying map tiles and querying street/building data uses **OpenStreetMap** services directly from your device.
-  - Optional HD satellite imagery is enabled only if you manually provide your own **MapTiler** API key (Bring Your Own Key).
-- **Contact:** For privacy questions, please open an issue in this repository.
+- **No accounts, no ads, no Sibkai Apps servers:** Your KML/GeoJSON files are processed locally on your device.
+- **External services used on demand or by the platform:**
+  - **OpenStreetMap & Nominatim** — map tiles, street/building queries, and address search.
+  - **Google Maps** — when you click *"Route"* / navigation, the destination/location is passed to Google Maps.
+  - **MapTiler (optional BYOK)** — used only if you enter your own API key.
+  - **Microsoft Store** — license verification and standard Microsoft crash/diagnostic summaries.
 
 ---
 
 ## Deutsch
 
-**Sibkai Map Pro** folgt einem **Local-First- und Privacy-First-Prinzip**.
+Dies ist eine Kurzübersicht. Die vollständige, verbindliche Datenschutzerklärung (DSGVO) findest du unter **[https://ancora-apps-legal.netlify.app/](https://ancora-apps-legal.netlify.app/)**.
 
-- **Keine Erhebung personenbezogener Daten:** Sibkai Apps sammelt, speichert, verkauft oder teilt keinerlei personenbezogene Daten, Nutzungsanalysen oder Telemetrie.
-- **Keine Konten, keine Werbung:** Die App funktioniert ohne Registrierung, Abo oder Werbenetzwerke.
-- **Lokale Kartendateien:** Alle geöffneten, gezeichneten, bearbeiteten oder exportierten KML- und GeoJSON-Dateien werden ausschließlich lokal auf deinem Windows-Gerät verarbeitet und niemals an Server von Sibkai Apps hochgeladen.
-- **Standort (GPS):** Dein Standort wird nur abgerufen, wenn du aktiv die Funktion *„Wo bin ich?“* nutzt. Die Koordinaten verlassen dein Gerät nicht.
-- **Externe Kartendienste:**
-  - Für die Darstellung von Kartenkacheln sowie Straßen- und Gebäudeinformationen kommuniziert die App direkt mit **OpenStreetMap**-Diensten.
-  - Optionale HD-Satellitenbilder werden nur aktiviert, wenn du selbst deinen eigenen **MapTiler**-API-Schlüssel (BYOK) eingibst.
-- **Kontakt:** Bei Fragen zum Datenschutz erstelle bitte ein Issue in diesem Repository.
+- **Keine Konten, keine Werbung, keine eigenen Server von Sibkai Apps:** Deine KML-/GeoJSON-Dateien werden lokal auf deinem Gerät verarbeitet.
+- **Externe Dienste bei Nutzung bzw. durch die Plattform:**
+  - **OpenStreetMap & Nominatim** — Kartenkacheln, Straßen-/Gebäudeabfragen und Adresssuche.
+  - **Google Maps** — beim Klick auf *„Route“* / Navigation werden Ziel bzw. Standort an Google Maps übergeben.
+  - **MapTiler (optional BYOK)** — nur wenn du selbst einen eigenen API-Schlüssel einträgst.
+  - **Microsoft Store** — Lizenzprüfung sowie standardmäßige Absturzberichte von Microsoft.
 
 ---
 
 ## Русский
 
-**Sibkai Map Pro** построено по принципу **Local-First и Privacy-First**.
+Это краткая сводка. Полная официальная Политика конфиденциальности (DSGVO / GDPR) размещена на странице **[https://ancora-apps-legal.netlify.app/](https://ancora-apps-legal.netlify.app/)**.
 
-- **Никакого сбора персональных данных:** Sibkai Apps не собирает, не хранит, не продаёт и не передаёт персональные данные, аналитику использования или телеметрию.
-- **Без аккаунтов и рекламы:** приложение работает без регистрации, подписок и рекламных модулей.
-- **Локальные файлы карт:** все открываемые, рисуемые, редактируемые и экспортируемые файлы KML и GeoJSON обрабатываются исключительно на твоём компьютере Windows и никогда не отправляются на серверы Sibkai Apps.
-- **Геопозиция (GPS):** координаты запрашиваются только тогда, когда ты сам нажимаешь *«Где я?»*, и остаются строго на устройстве.
-- **Внешние картографические сервисы:**
-  - Для загрузки тайлов карты и сведений об улицах и зданиях приложение обращается напрямую к сервисам **OpenStreetMap**.
-  - Опциональные HD-спутниковые снимки работают только при самостоятельном вводе личного ключа **MapTiler API** (BYOK).
-- **Связь:** по вопросам конфиденциальности можно создать Issue в этом репозитории.
+- **Без аккаунтов, рекламы и собственных серверов Sibkai Apps:** файлы KML и GeoJSON обрабатываются локально на твоём устройстве.
+- **Внешние сервисы по запросу пользователя или платформы:**
+  - **OpenStreetMap и Nominatim** — загрузка тайлов карты, данных об улицах/домах и поиск адресов.
+  - **Google Maps** — при нажатии *«Маршрут»* координаты/местоположение передаются в Google Maps.
+  - **MapTiler (опционально BYOK)** — только если ты сам ввёл свой API-ключ.
+  - **Microsoft Store** — проверка лицензии и стандартные сводки о сбоях от Microsoft.
