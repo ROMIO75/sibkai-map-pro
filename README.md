@@ -11,8 +11,12 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63"><img src="https://img.shields.io/badge/Microsoft%20Store-Sibkai%20Map%20Pro-0078D4?logo=microsoft&logoColor=white" alt="Microsoft Store" /></a>
+  <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63"><img src="https://img.shields.io/badge/Microsoft%20Store-Available%20Now-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Available on Microsoft Store" /></a>
+</p>
+
+<p align="center">
   <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63"><img src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white" alt="Platform Windows" /></a>
+  <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63"><img src="https://img.shields.io/badge/License-One--Time%20Purchase-2EA44F" alt="One-Time Purchase" /></a>
   <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63"><img src="https://img.shields.io/badge/Languages-15-blueviolet" alt="15 Languages" /></a>
   <a href="PRIVACY.md"><img src="https://img.shields.io/badge/Privacy-Local--First-informational" alt="Privacy Local-First" /></a>
 </p>
@@ -26,8 +30,15 @@
 ## English
 
 ### Get Sibkai Map Pro
-Official Microsoft Store page:
-**[apps.microsoft.com/detail/9PN9N1W3TN63](https://apps.microsoft.com/detail/9PN9N1W3TN63)**
+Now **live** on the official Microsoft Store:
+
+<p>
+  <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63">
+    <img src="https://img.shields.io/badge/Get%20it%20from-Microsoft%20Store-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get it from Microsoft Store" />
+  </a>
+</p>
+
+Direct link: **[apps.microsoft.com/detail/9PN9N1W3TN63](https://apps.microsoft.com/detail/9PN9N1W3TN63)**
 
 <p align="center">
   <img src="assets/field-vs-pro.jpg" alt="Sibkai Map vs Sibkai Map Pro" width="85%" />
@@ -54,15 +65,22 @@ Looking for a free viewer? Check out **[Sibkai Map](https://github.com/ROMIO75/s
 - Found an issue? **[Report a bug](https://github.com/ROMIO75/sibkai-map-pro/issues/new?template=bug_report.md)**
 - Have an idea or language request? **[Request a feature](https://github.com/ROMIO75/sibkai-map-pro/issues/new?template=feature_request.md)**
 
-> *Note: This repository is the official public hub for documentation, feedback, and feature requests. The application source code is not published here.*
+> *Note: This repository is the official public hub for documentation, release announcements, feedback, and feature requests. The application source code is not published here.*
 
 ---
 
 ## Deutsch
 
 ### Sibkai Map Pro im Microsoft Store
-Offizielle Store-Seite:
-**[apps.microsoft.com/detail/9PN9N1W3TN63](https://apps.microsoft.com/detail/9PN9N1W3TN63)**
+Jetzt **offiziell verfügbar** im Microsoft Store:
+
+<p>
+  <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63">
+    <img src="https://img.shields.io/badge/Laden%20im-Microsoft%20Store-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Laden im Microsoft Store" />
+  </a>
+</p>
+
+Direktlink: **[apps.microsoft.com/detail/9PN9N1W3TN63](https://apps.microsoft.com/detail/9PN9N1W3TN63)**
 
 ### Hauptfunktionen
 - **Gebietspolygone zeichnen & bearbeiten:** Neue Gebiete anlegen, Grenzen punktgenau anpassen und Gruppen direkt auf der Karte strukturieren.
@@ -90,8 +108,15 @@ Du brauchst nur einen kostenlosen Viewer? Sieh dir **[Sibkai Map](https://github
 ## Русский
 
 ### Sibkai Map Pro в Microsoft Store
-Официальная страница в магазине:
-**[apps.microsoft.com/detail/9PN9N1W3TN63](https://apps.microsoft.com/detail/9PN9N1W3TN63)**
+Теперь **официально в продаже** в Microsoft Store:
+
+<p>
+  <a href="https://apps.microsoft.com/detail/9PN9N1W3TN63">
+    <img src="https://img.shields.io/badge/Скачать%20в-Microsoft%20Store-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Скачать в Microsoft Store" />
+  </a>
+</p>
+
+Прямая ссылка: **[apps.microsoft.com/detail/9PN9N1W3TN63](https://apps.microsoft.com/detail/9PN9N1W3TN63)**
 
 ### Возможности
 - **Рисование и редактирование полигонов:** создавай новые участки, точно правь границы по вершинам и организуй группы прямо на карте.
